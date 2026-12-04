@@ -1,0 +1,367 @@
+{
+  "retrieved_at": "2026-12-04",
+  "dataset_updated_on": "2026-11-11",
+  "attribution": "Source: World Bank, World Development Indicators. Regional totals calculated by Nordic Central Asia Business Gateway.",
+  "methodology": {
+    "reference_year": "Each indicator uses the latest reference year with a reported value for all ten countries as of the retrieval date. The year and unit in indicators apply to every country and region.",
+    "aggregation": "Each regional value is the sum for its five listed WDI economies before any rounding for display.",
+    "geographic_scope": "The Nordic group uses the individual country series for Denmark, Finland, Iceland, Norway and Sweden. Separate series for Greenland and the Faroe Islands are excluded. Central Asia comprises Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan.",
+    "dating": "The retrieval date identifies this snapshot. Reference years appear in the indicators section."
+  },
+  "source_snapshot_sha256": "61c01bd46a2696b057835834e2d43c5257b394342f72173b443bcddf38c9fd4a",
+  "indicators": {
+    "AG.SRF.TOTL.K2": {
+      "label": "Surface area",
+      "unit": "km²",
+      "year": 2024,
+      "definition": "The WDI measure covers land, inland water and some coastal waterways.",
+      "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2",
+      "api_url": "https://api.worldbank.org/v2/country/DNK;FIN;ISL;NOR;SWE;KAZ;KGZ;TJK;TKM;UZB/indicator/AG.SRF.TOTL.K2?source=2&date=2024&format=json&per_page=100"
+    },
+    "SP.POP.TOTL": {
+      "label": "Population",
+      "unit": "people",
+      "year": 2025,
+      "definition": "Total resident population, measured at midyear.",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "api_url": "https://api.worldbank.org/v2/country/DNK;FIN;ISL;NOR;SWE;KAZ;KGZ;TJK;TKM;UZB/indicator/SP.POP.TOTL?source=2&date=2025&format=json&per_page=100"
+    },
+    "NY.GDP.MKTP.CD": {
+      "label": "Nominal GDP",
+      "unit": "current US$",
+      "year": 2025,
+      "definition": "Gross domestic product at current prices, expressed in US dollars.",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "api_url": "https://api.worldbank.org/v2/country/DNK;FIN;ISL;NOR;SWE;KAZ;KGZ;TJK;TKM;UZB/indicator/NY.GDP.MKTP.CD?source=2&date=2025&format=json&per_page=100"
+    }
+  },
+  "countries": {
+    "DK": {
+      "name": "Denmark",
+      "capital": "Copenhagen",
+      "region": "nordic",
+      "values": {
+        "AG.SRF.TOTL.K2": {
+          "value": 42920,
+          "year": 2024,
+          "unit": "km²",
+          "country_code": "DK",
+          "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=DK",
+          "retrieved_at": "2026-12-04"
+        },
+        "SP.POP.TOTL": {
+          "value": 6009169,
+          "year": 2025,
+          "unit": "people",
+          "country_code": "DK",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=DK",
+          "retrieved_at": "2026-12-04"
+        },
+        "NY.GDP.MKTP.CD": {
+          "value": 462526660468.393,
+          "year": 2025,
+          "unit": "current US$",
+          "country_code": "DK",
+          "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=DK",
+          "retrieved_at": "2026-12-04"
+        }
+      }
+    },
+    "FI": {
+      "name": "Finland",
+      "capital": "Helsinki",
+      "region": "nordic",
+      "values": {
+        "AG.SRF.TOTL.K2": {
+          "value": 338485,
+          "year": 2024,
+          "unit": "km²",
+          "country_code": "FI",
+          "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=FI",
+          "retrieved_at": "2026-12-04"
+        },
+        "SP.POP.TOTL": {
+          "value": 5646436,
+          "year": 2025,
+          "unit": "people",
+          "country_code": "FI",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=FI",
+          "retrieved_at": "2026-12-04"
+        },
+        "NY.GDP.MKTP.CD": {
+          "value": 317039368819.607,
+          "year": 2025,
+          "unit": "current US$",
+          "country_code": "FI",
+          "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=FI",
+          "retrieved_at": "2026-12-04"
+        }
+      }
+    },
+    "IS": {
+      "name": "Iceland",
+      "capital": "Reykjavík",
+      "region": "nordic",
+      "values": {
+        "AG.SRF.TOTL.K2": {
+          "value": 103000,
+          "year": 2024,
+          "unit": "km²",
+          "country_code": "IS",
+          "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=IS",
+          "retrieved_at": "2026-12-04"
+        },
+        "SP.POP.TOTL": {
+          "value": 392404,
+          "year": 2025,
+          "unit": "people",
+          "country_code": "IS",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IS",
+          "retrieved_at": "2026-12-04"
+        },
+        "NY.GDP.MKTP.CD": {
+          "value": 38582528789.0033,
+          "year": 2025,
+          "unit": "current US$",
+          "country_code": "IS",
+          "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IS",
+          "retrieved_at": "2026-12-04"
+        }
+      }
+    },
+    "NO": {
+      "name": "Norway",
+      "capital": "Oslo",
+      "region": "nordic",
+      "values": {
+        "AG.SRF.TOTL.K2": {
+          "value": 624500,
+          "year": 2024,
+          "unit": "km²",
+          "country_code": "NO",
+          "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=NO",
+          "retrieved_at": "2026-12-04"
+        },
+        "SP.POP.TOTL": {
+          "value": 5610870,
+          "year": 2025,
+          "unit": "people",
+          "country_code": "NO",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NO",
+          "retrieved_at": "2026-12-04"
+        },
+        "NY.GDP.MKTP.CD": {
+          "value": 530755719438.879,
+          "year": 2025,
+          "unit": "current US$",
+          "country_code": "NO",
+          "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=NO",
+          "retrieved_at": "2026-12-04"
+        }
+      }
+    },
+    "SE": {
+      "name": "Sweden",
+      "capital": "Stockholm",
+      "region": "nordic",
+      "values": {
+        "AG.SRF.TOTL.K2": {
+          "value": 528860,
+          "year": 2024,
+          "unit": "km²",
+          "country_code": "SE",
+          "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=SE",
+          "retrieved_at": "2026-12-04"
+        },
+        "SP.POP.TOTL": {
+          "value": 10596620,
+          "year": 2025,
+          "unit": "people",
+          "country_code": "SE",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=SE",
+          "retrieved_at": "2026-12-04"
+        },
+        "NY.GDP.MKTP.CD": {
+          "value": 668998664082.081,
+          "year": 2025,
+          "unit": "current US$",
+          "country_code": "SE",
+          "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SE",
+          "retrieved_at": "2026-12-04"
+        }
+      }
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "region": "central_asia",
+      "values": {
+        "AG.SRF.TOTL.K2": {
+          "value": 2724902,
+          "year": 2024,
+          "unit": "km²",
+          "country_code": "KZ",
+          "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=KZ",
+          "retrieved_at": "2026-12-04"
+        },
+        "SP.POP.TOTL": {
+          "value": 20843754,
+          "year": 2025,
+          "unit": "people",
+          "country_code": "KZ",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KZ",
+          "retrieved_at": "2026-12-04"
+        },
+        "NY.GDP.MKTP.CD": {
+          "value": 306239209650.024,
+          "year": 2025,
+          "unit": "current US$",
+          "country_code": "KZ",
+          "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=KZ",
+          "retrieved_at": "2026-12-04"
+        }
+      }
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "region": "central_asia",
+      "values": {
+        "AG.SRF.TOTL.K2": {
+          "value": 199950,
+          "year": 2024,
+          "unit": "km²",
+          "country_code": "KG",
+          "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=KG",
+          "retrieved_at": "2026-12-04"
+        },
+        "SP.POP.TOTL": {
+          "value": 7343064,
+          "year": 2025,
+          "unit": "people",
+          "country_code": "KG",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KG",
+          "retrieved_at": "2026-12-04"
+        },
+        "NY.GDP.MKTP.CD": {
+          "value": 22623752095.4613,
+          "year": 2025,
+          "unit": "current US$",
+          "country_code": "KG",
+          "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=KG",
+          "retrieved_at": "2026-12-04"
+        }
+      }
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "capital": "Dushanbe",
+      "region": "central_asia",
+      "values": {
+        "AG.SRF.TOTL.K2": {
+          "value": 141379,
+          "year": 2024,
+          "unit": "km²",
+          "country_code": "TJ",
+          "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=TJ",
+          "retrieved_at": "2026-12-04"
+        },
+        "SP.POP.TOTL": {
+          "value": 10786734,
+          "year": 2025,
+          "unit": "people",
+          "country_code": "TJ",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=TJ",
+          "retrieved_at": "2026-12-04"
+        },
+        "NY.GDP.MKTP.CD": {
+          "value": 17660626562.4832,
+          "year": 2025,
+          "unit": "current US$",
+          "country_code": "TJ",
+          "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=TJ",
+          "retrieved_at": "2026-12-04"
+        }
+      }
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "region": "central_asia",
+      "values": {
+        "AG.SRF.TOTL.K2": {
+          "value": 491209,
+          "year": 2024,
+          "unit": "km²",
+          "country_code": "TM",
+          "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=TM",
+          "retrieved_at": "2026-12-04"
+        },
+        "SP.POP.TOTL": {
+          "value": 7618847,
+          "year": 2025,
+          "unit": "people",
+          "country_code": "TM",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=TM",
+          "retrieved_at": "2026-12-04"
+        },
+        "NY.GDP.MKTP.CD": {
+          "value": 49828621355.6516,
+          "year": 2025,
+          "unit": "current US$",
+          "country_code": "TM",
+          "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=TM",
+          "retrieved_at": "2026-12-04"
+        }
+      },
+      "methodology_note": {
+        "indicator": "gdp_current_usd",
+        "text": "For Turkmenistan, WDI documents the use of an alternative currency conversion factor in 2019–2025 because multiple exchange rates applied.",
+        "source_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/country/TKM"
+      }
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "region": "central_asia",
+      "values": {
+        "AG.SRF.TOTL.K2": {
+          "value": 448923,
+          "year": 2024,
+          "unit": "km²",
+          "country_code": "UZ",
+          "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=UZ",
+          "retrieved_at": "2026-12-04"
+        },
+        "SP.POP.TOTL": {
+          "value": 37053428,
+          "year": 2025,
+          "unit": "people",
+          "country_code": "UZ",
+          "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=UZ",
+          "retrieved_at": "2026-12-04"
+        },
+        "NY.GDP.MKTP.CD": {
+          "value": 147038081129.405,
+          "year": 2025,
+          "unit": "current US$",
+          "country_code": "UZ",
+          "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=UZ",
+          "retrieved_at": "2026-12-04"
+        }
+      }
+    }
+  },
+  "regional_totals": {
+    "nordic": {
+      "AG.SRF.TOTL.K2": 1637765,
+      "SP.POP.TOTL": 28255499,
+      "NY.GDP.MKTP.CD": 2017902941597.9634
+    },
+    "central_asia": {
+      "AG.SRF.TOTL.K2": 4006363,
+      "SP.POP.TOTL": 83645827,
+      "NY.GDP.MKTP.CD": 543390290793.0251
+    }
+  }
+}

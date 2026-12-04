@@ -1,0 +1,15 @@
+{
+  "mode": "production",
+  "demo_count": 0,
+  "preview_draft_count": 0,
+  "approved_count": 0,
+  "generated_routes": [
+    "/",
+    "/about/",
+    "/opportunities/",
+    "/markets/",
+    "/approach/",
+    "/contact/",
+    "/privacy/"
+  ]
+}

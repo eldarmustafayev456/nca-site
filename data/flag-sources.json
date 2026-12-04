@@ -1,0 +1,58 @@
+{
+  "KG": {
+    "source_url": "https://flagcdn.com/kg.svg",
+    "retrieved_on": "2026-12-04",
+    "sha256": "b6e67c6fce0ab4dcd376abf4b1656bd8bc9a654c8320d4eef45c810921a1c869",
+    "viewBox": "0 0 550.469 330.281",
+    "colors": [
+      "#ff0"
+    ]
+  },
+  "TJ": {
+    "source_url": "https://flagcdn.com/tj.svg",
+    "retrieved_on": "2026-12-04",
+    "sha256": "597f154cc4f0bc5b4941c880fd2cd79c2a20a1b1d5845c86e934c4500fab78d8",
+    "viewBox": null,
+    "colors": [
+      "#060",
+      "#c00",
+      "#f8c300",
+      "#fff"
+    ]
+  },
+  "UZ": {
+    "source_url": "https://flagcdn.com/uz.svg",
+    "retrieved_on": "2026-12-04",
+    "sha256": "7ce6e8b7f4dd2a5bc050f9e538d22fde2fd371df15b751e48a29c1c3cb3df00b",
+    "viewBox": null,
+    "colors": [
+      "#3081f7",
+      "#308738",
+      "#ee162e",
+      "#fff"
+    ]
+  },
+  "TM": {
+    "source_url": "https://flagcdn.com/tm.svg",
+    "retrieved_on": "2026-12-04",
+    "sha256": "a03b94f68d3eec97f3cdc495ceb98af910087b2623a02dc233820dfcc2ec2085",
+    "viewBox": null,
+    "colors": [
+      "#00843d",
+      "#383739",
+      "#d22630",
+      "#ffc72c",
+      "#fff"
+    ]
+  },
+  "KZ": {
+    "source_url": "https://flagcdn.com/kz.svg",
+    "retrieved_on": "2026-12-04",
+    "sha256": "71a7d90e17ae74f6bf9572d9560b83d2d6ca047482fe2a229b770c67338f3848",
+    "viewBox": null,
+    "colors": [
+      "#00abc2",
+      "#ffec2d"
+    ]
+  }
+}

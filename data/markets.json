@@ -1,0 +1,253 @@
+{
+  "retrieved_on": "2026-12-04",
+  "dataset": "World Development Indicators",
+  "publisher": "World Bank",
+  "dataset_updated_on": "2026-11-11",
+  "attribution": "Source: World Bank, World Development Indicators. Regional totals calculated by Nordic Central Asia Business Gateway.",
+  "methodology": {
+    "reference_year": "Each indicator uses the latest reference year with a reported value for all ten countries as of the retrieval date. The year and unit in indicators apply to every country and region.",
+    "aggregation": "Each regional value is the sum for its five listed WDI economies before any rounding for display.",
+    "geographic_scope": "The Nordic group uses the individual country series for Denmark, Finland, Iceland, Norway and Sweden. Separate series for Greenland and the Faroe Islands are excluded. Central Asia comprises Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan.",
+    "dating": "The retrieval date identifies this snapshot. Reference years appear in the indicators section."
+  },
+  "indicators": {
+    "surface_area_km2": {
+      "label": "Surface area",
+      "unit": "km²",
+      "year": 2024,
+      "wdi_code": "AG.SRF.TOTL.K2",
+      "definition": "The WDI measure covers land, inland water and some coastal waterways.",
+      "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2",
+      "api_url": "https://api.worldbank.org/v2/country/DNK;FIN;ISL;NOR;SWE;KAZ;KGZ;TJK;TKM;UZB/indicator/AG.SRF.TOTL.K2?source=2&date=2024&format=json&per_page=100"
+    },
+    "population": {
+      "label": "Population",
+      "unit": "people",
+      "year": 2025,
+      "wdi_code": "SP.POP.TOTL",
+      "definition": "Total resident population, measured at midyear.",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "api_url": "https://api.worldbank.org/v2/country/DNK;FIN;ISL;NOR;SWE;KAZ;KGZ;TJK;TKM;UZB/indicator/SP.POP.TOTL?source=2&date=2025&format=json&per_page=100"
+    },
+    "gdp_current_usd": {
+      "label": "Nominal GDP",
+      "unit": "current US$",
+      "year": 2025,
+      "wdi_code": "NY.GDP.MKTP.CD",
+      "definition": "Gross domestic product at current prices, expressed in US dollars.",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "api_url": "https://api.worldbank.org/v2/country/DNK;FIN;ISL;NOR;SWE;KAZ;KGZ;TJK;TKM;UZB/indicator/NY.GDP.MKTP.CD?source=2&date=2025&format=json&per_page=100"
+    }
+  },
+  "regions": [
+    {
+      "id": "nordic",
+      "name": "Nordic countries",
+      "members": [
+        "DNK",
+        "FIN",
+        "ISL",
+        "NOR",
+        "SWE"
+      ],
+      "values": {
+        "surface_area_km2": 1637765,
+        "population": 28255499,
+        "gdp_current_usd": 2017902941597.9633
+      }
+    },
+    {
+      "id": "central_asia",
+      "name": "Central Asia",
+      "members": [
+        "KAZ",
+        "KGZ",
+        "TJK",
+        "TKM",
+        "UZB"
+      ],
+      "values": {
+        "surface_area_km2": 4006363,
+        "population": 83645827,
+        "gdp_current_usd": 543390290793.0251
+      }
+    }
+  ],
+  "countries": [
+    {
+      "iso3": "DNK",
+      "iso2": "DK",
+      "region": "nordic",
+      "name": "Denmark",
+      "capital": "Copenhagen",
+      "values": {
+        "surface_area_km2": 42920,
+        "population": 6009169,
+        "gdp_current_usd": 462526660468.393
+      },
+      "sources": {
+        "surface_area_km2": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=DK",
+        "population": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=DK",
+        "gdp_current_usd": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=DK"
+      }
+    },
+    {
+      "iso3": "FIN",
+      "iso2": "FI",
+      "region": "nordic",
+      "name": "Finland",
+      "capital": "Helsinki",
+      "values": {
+        "surface_area_km2": 338485,
+        "population": 5646436,
+        "gdp_current_usd": 317039368819.607
+      },
+      "sources": {
+        "surface_area_km2": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=FI",
+        "population": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=FI",
+        "gdp_current_usd": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=FI"
+      }
+    },
+    {
+      "iso3": "ISL",
+      "iso2": "IS",
+      "region": "nordic",
+      "name": "Iceland",
+      "capital": "Reykjavík",
+      "values": {
+        "surface_area_km2": 103000,
+        "population": 392404,
+        "gdp_current_usd": 38582528789.0033
+      },
+      "sources": {
+        "surface_area_km2": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=IS",
+        "population": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IS",
+        "gdp_current_usd": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IS"
+      }
+    },
+    {
+      "iso3": "NOR",
+      "iso2": "NO",
+      "region": "nordic",
+      "name": "Norway",
+      "capital": "Oslo",
+      "values": {
+        "surface_area_km2": 624500,
+        "population": 5610870,
+        "gdp_current_usd": 530755719438.879
+      },
+      "sources": {
+        "surface_area_km2": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=NO",
+        "population": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NO",
+        "gdp_current_usd": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=NO"
+      }
+    },
+    {
+      "iso3": "SWE",
+      "iso2": "SE",
+      "region": "nordic",
+      "name": "Sweden",
+      "capital": "Stockholm",
+      "values": {
+        "surface_area_km2": 528860,
+        "population": 10596620,
+        "gdp_current_usd": 668998664082.081
+      },
+      "sources": {
+        "surface_area_km2": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=SE",
+        "population": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=SE",
+        "gdp_current_usd": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SE"
+      }
+    },
+    {
+      "iso3": "KAZ",
+      "iso2": "KZ",
+      "region": "central_asia",
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "values": {
+        "surface_area_km2": 2724902,
+        "population": 20843754,
+        "gdp_current_usd": 306239209650.024
+      },
+      "sources": {
+        "surface_area_km2": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=KZ",
+        "population": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KZ",
+        "gdp_current_usd": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=KZ"
+      }
+    },
+    {
+      "iso3": "KGZ",
+      "iso2": "KG",
+      "region": "central_asia",
+      "name": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "values": {
+        "surface_area_km2": 199950,
+        "population": 7343064,
+        "gdp_current_usd": 22623752095.4613
+      },
+      "sources": {
+        "surface_area_km2": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=KG",
+        "population": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KG",
+        "gdp_current_usd": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=KG"
+      }
+    },
+    {
+      "iso3": "TJK",
+      "iso2": "TJ",
+      "region": "central_asia",
+      "name": "Tajikistan",
+      "capital": "Dushanbe",
+      "values": {
+        "surface_area_km2": 141379,
+        "population": 10786734,
+        "gdp_current_usd": 17660626562.4832
+      },
+      "sources": {
+        "surface_area_km2": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=TJ",
+        "population": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=TJ",
+        "gdp_current_usd": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=TJ"
+      }
+    },
+    {
+      "iso3": "TKM",
+      "iso2": "TM",
+      "region": "central_asia",
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "values": {
+        "surface_area_km2": 491209,
+        "population": 7618847,
+        "gdp_current_usd": 49828621355.6516
+      },
+      "sources": {
+        "surface_area_km2": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=TM",
+        "population": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=TM",
+        "gdp_current_usd": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=TM"
+      },
+      "methodology_note": {
+        "indicator": "gdp_current_usd",
+        "text": "For Turkmenistan, WDI documents the use of an alternative currency conversion factor in 2019–2025 because multiple exchange rates applied.",
+        "source_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/country/TKM"
+      }
+    },
+    {
+      "iso3": "UZB",
+      "iso2": "UZ",
+      "region": "central_asia",
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "values": {
+        "surface_area_km2": 448923,
+        "population": 37053428,
+        "gdp_current_usd": 147038081129.405
+      },
+      "sources": {
+        "surface_area_km2": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=UZ",
+        "population": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=UZ",
+        "gdp_current_usd": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=UZ"
+      }
+    }
+  ]
+}
