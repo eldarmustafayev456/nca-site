@@ -6,4 +6,4 @@ Build: `python3 scripts/build.py --mode production`. GitHub Pages serves `/docs`
 
 Only business-team-approved records belong in `data/projects.approved.json`. The public repository contains no private review projects or internal source notes. Preview/demo sources are empty.
 
-The contact form posts to the separate aHost endpoint at https://forms.nordiccentralasia.com/enquiry.php. Mail credentials are not included in this repository.
+Public contact currently opens a message to project@nordiccentralasia.com. Automated form delivery is not enabled: the separate aHost handler needs mailbox authentication and HTTPS before activation. Mail credentials are never included in this repository.

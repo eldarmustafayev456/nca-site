@@ -74,3 +74,12 @@ $$('img[data-country-flag]').forEach(image=>{
  image.addEventListener('error',hideBroken);
  if(image.complete&&image.naturalWidth===0)hideBroken();
 });
+
+const contactEmail=$('#contact-email');
+if(contactEmail){
+ const query=new URLSearchParams(location.search),project=projects.find(p=>p.id===query.get('project'));
+ const countryNames={UZ:'Uzbekistan',KZ:'Kazakhstan',KG:'Kyrgyzstan',TJ:'Tajikistan',TM:'Turkmenistan'};
+ const country=countryNames[query.get('country')];
+ const subject=project?'NCA project enquiry — '+project.title:country?'NCA market enquiry — '+country:'NCA business enquiry';
+ contactEmail.href='mailto:project@nordiccentralasia.com?subject='+encodeURIComponent(subject)+(project?'&body='+encodeURIComponent('Project reference: '+project.id+'\nProject: '+project.title+'\n\n'): '');
+}
